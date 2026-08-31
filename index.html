@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>FAQIH STORE</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0d0617;
+      color: white;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 500px;
+      margin: auto;
+      padding: 25px 0;
+    }
+
+    /* HEADER */
+    .profile {
+      text-align: center;
+      padding: 25px 10px;
+    }
+
+    .logo {
+      width: 90px;
+      height: 90px;
+      margin: auto;
+      border-radius: 22px;
+      background: linear-gradient(135deg, #8b2cff, #4b0b8f);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      font-weight: bold;
+      box-shadow: 0 0 30px rgba(145, 45, 255, .35);
+    }
+
+    .profile h1 {
+      margin-top: 15px;
+      font-size: 28px;
+    }
+
+    .profile p {
+      color: #bdb2c9;
+      margin-top: 7px;
+    }
+
+    /* CARD */
+    .card {
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 18px;
+      padding: 18px;
+      margin-top: 15px;
+      backdrop-filter: blur(10px);
+    }
+
+    .card h2 {
+      font-size: 18px;
+      margin-bottom: 14px;
+      color: #c77dff;
+    }
+
+    /* PRODUCT */
+    .product {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 13px 0;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    .product:last-child {
+      border-bottom: none;
+    }
+
+    .product-name {
+      font-weight: bold;
+    }
+
+    .product-desc {
+      color: #999;
+      font-size: 12px;
+      margin-top: 4px;
+    }
+
+    .price {
+      color: #d79cff;
+      font-weight: bold;
+      white-space: nowrap;
+    }
+
+    /* BUTTON */
+    .button {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      color: white;
+      background: linear-gradient(135deg, #8b2cff, #5d13a8);
+      padding: 14px;
+      border-radius: 13px;
+      margin-top: 12px;
+      font-weight: bold;
+      transition: .2s;
+    }
+
+    .button:hover {
+      transform: scale(1.02);
+    }
+
+    .button.secondary {
+      background: rgba(255,255,255,.08);
+    }
+
+    /* PAYMENT */
+    .payment {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .pay-box {
+      background: rgba(255,255,255,.05);
+      border-radius: 13px;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .pay-box strong {
+      display: block;
+      color: #d79cff;
+      margin-bottom: 5px;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      color: #777;
+      font-size: 12px;
+      padding: 25px 0 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- PROFILE -->
+    <div class="profile">
+      <div class="logo">F</div>
+
+      <h1>FAQIH STORE</h1>
+
+      <p>Solusi digital murah, cepat & terpercaya 🚀</p>
+    </div>
+
+    <!-- LAYANAN -->
+    <div class="card">
+      <h2>🔥 LIST LAYANAN</h2>
+
+      <div class="product">
+        <div>
+          <div class="product-name">TikTok Views</div>
+          <div class="product-desc">Mulai dari 1K views</div>
+        </div>
+
+        <div class="price">Rp1K+</div>
+      </div>
+
+      <div class="product">
+        <div>
+          <div class="product-name">TikTok Followers</div>
+          <div class="product-desc">Proses cepat</div>
+        </div>
+
+        <div class="price">Rp2K+</div>
+      </div>
+
+      <div class="product">
+        <div>
+          <div class="product-name">Instagram Followers</div>
+          <div class="product-desc">Harga terjangkau</div>
+        </div>
+
+        <div class="price">Rp2K+</div>
+      </div>
+
+      <div class="product">
+        <div>
+          <div class="product-name">Instagram Likes</div>
+          <div class="product-desc">Proses otomatis</div>
+        </div>
+
+        <div class="price">Rp1K+</div>
+      </div>
+
+      <div class="product">
+        <div>
+          <div class="product-name">Jasa Design</div>
+          <div class="product-desc">Logo, poster & lainnya</div>
+        </div>
+
+        <div class="price">Rp5K+</div>
+      </div>
+    </div>
+
+    <!-- KEUNGGULAN -->
+    <div class="card">
+      <h2>⚡ KEUNGGULAN</h2>
+
+      <p>✅ Harga murah</p>
+      <p>✅ Proses cepat</p>
+      <p>✅ Order mudah</p>
+      <p>✅ Admin responsif</p>
+      <p>✅ Cocok untuk pemula</p>
+    </div>
+
+    <!-- PAYMENT -->
+    <div class="card">
+      <h2>💳 PAYMENT</h2>
+
+      <div class="payment">
+
+        <div class="pay-box">
+          <strong>DANA</strong>
+          Tersedia
+        </div>
+
+        <div class="pay-box">
+          <strong>QRIS</strong>
+          Tersedia
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ORDER -->
+    <div class="card">
+
+      <h2>📩 ORDER SEKARANG</h2>
+
+      <p style="color:#aaa; font-size:14px;">
+        Klik tombol di bawah untuk menghubungi admin dan melakukan pemesanan.
+      </p>
+
+      <!-- GANTI NOMOR DI SINI -->
+      <a
+        class="button"
+        href="https://wa.me/62882016234901?text=Halo%20FAQIH,%20saya%20mau%20order."
+        target="_blank">
+        💬 ORDER VIA WHATSAPP
+      </a>
+
+      <a class="button secondary" href="#">
+        📋 LIHAT SEMUA PRODUK
+      </a>
+
+    </div>
+
+    <footer>
+      © 2026 FAQIH STORE • All Rights Reserved
+    </footer>
+
+  </div>
+
+</body>
+</html>
